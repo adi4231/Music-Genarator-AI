@@ -1,0 +1,292 @@
+2024-10-10 10:31:52,001 - INFO - Output directory created or already exists.
+2024-10-10 10:31:55,342 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 10:32:01,072 - INFO - MusicGen model loaded.
+2024-10-10 10:32:01,420 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:32:28,777 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:32:28,778 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:32:28,807 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Error: WARNING[XFORMERS]: xFormers can't load C++/CUDA extensions. xFormers was built for:
+    PyTorch 2.1.0+cu121 with CUDA 1201 (you have 2.1.0+cu118)
+    Python  3.9.13 (you have 3.9.20)
+  Please reinstall xformers (see https://github.com/facebookresearch/xformers#installing-xformers)
+  Memory-efficient attention, SwiGLU, sparse and more won't be available.
+  Set XFORMERS_MORE_DETAILS=1 for more details
+A matching Triton is not available, some optimizations will not be enabled.
+Error caught was: No module named 'triton'
+2024-10-10 10:31:52,001 - INFO - Output directory created or already exists.
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\models\musicgen.py:80: UserWarning: MusicGen pretrained model relying on deprecated checkpoint mapping. Please use full pre-trained id instead: facebook/musicgen-medium
+  warnings.warn(
+2024-10-10 10:31:55,342 - INFO - T5 will be evaluated with autocast as float32
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\torch\nn\utils\weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+2024-10-10 10:32:01,072 - INFO - MusicGen model loaded.
+2024-10-10 10:32:01,420 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:32:28,777 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:32:28,778 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:32:28,807 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Traceback (most recent call last):
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\generate_audio.py", line 62, in <module>
+    generate_audio(prompt)
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\generate_audio.py", line 54, in generate_audio
+    display_audio(res, 32000)
+  File "C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\utils\notebook.py", line 32, in display_audio
+    ipd.display(ipd.Audio(audio, rate=sample_rate))
+NameError: name 'ipd' is not defined
+
+2024-10-10 10:57:52,244 - INFO - Output directory created or already exists.
+2024-10-10 10:57:56,072 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 10:58:02,354 - INFO - MusicGen model loaded.
+2024-10-10 10:58:02,710 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:58:28,938 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:58:28,940 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:58:28,970 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Error: WARNING[XFORMERS]: xFormers can't load C++/CUDA extensions. xFormers was built for:
+    PyTorch 2.1.0+cu121 with CUDA 1201 (you have 2.1.0+cu118)
+    Python  3.9.13 (you have 3.9.20)
+  Please reinstall xformers (see https://github.com/facebookresearch/xformers#installing-xformers)
+  Memory-efficient attention, SwiGLU, sparse and more won't be available.
+  Set XFORMERS_MORE_DETAILS=1 for more details
+A matching Triton is not available, some optimizations will not be enabled.
+Error caught was: No module named 'triton'
+2024-10-10 10:57:52,244 - INFO - Output directory created or already exists.
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\models\musicgen.py:80: UserWarning: MusicGen pretrained model relying on deprecated checkpoint mapping. Please use full pre-trained id instead: facebook/musicgen-medium
+  warnings.warn(
+2024-10-10 10:57:56,072 - INFO - T5 will be evaluated with autocast as float32
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\torch\nn\utils\weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+2024-10-10 10:58:02,354 - INFO - MusicGen model loaded.
+2024-10-10 10:58:02,710 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:58:28,938 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:58:28,940 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:58:28,970 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Traceback (most recent call last):
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 62, in <module>
+    generate_audio(prompt)
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 54, in generate_audio
+    display_audio(res, 32000)
+  File "C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\utils\notebook.py", line 32, in display_audio
+    ipd.display(ipd.Audio(audio, rate=sample_rate))
+NameError: name 'ipd' is not defined
+
+2024-10-10 10:58:46,259 - INFO - Output directory created or already exists.
+2024-10-10 10:58:49,657 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 10:58:54,865 - INFO - MusicGen model loaded.
+2024-10-10 10:58:55,233 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:59:22,555 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:59:22,556 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:59:22,587 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Error: WARNING[XFORMERS]: xFormers can't load C++/CUDA extensions. xFormers was built for:
+    PyTorch 2.1.0+cu121 with CUDA 1201 (you have 2.1.0+cu118)
+    Python  3.9.13 (you have 3.9.20)
+  Please reinstall xformers (see https://github.com/facebookresearch/xformers#installing-xformers)
+  Memory-efficient attention, SwiGLU, sparse and more won't be available.
+  Set XFORMERS_MORE_DETAILS=1 for more details
+A matching Triton is not available, some optimizations will not be enabled.
+Error caught was: No module named 'triton'
+2024-10-10 10:58:46,259 - INFO - Output directory created or already exists.
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\models\musicgen.py:80: UserWarning: MusicGen pretrained model relying on deprecated checkpoint mapping. Please use full pre-trained id instead: facebook/musicgen-medium
+  warnings.warn(
+2024-10-10 10:58:49,657 - INFO - T5 will be evaluated with autocast as float32
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\torch\nn\utils\weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+2024-10-10 10:58:54,865 - INFO - MusicGen model loaded.
+2024-10-10 10:58:55,233 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 10:59:22,555 - INFO - Audio generation started for prompt: '80s synthwave with distorted vocals and a pulsating retro bassline'
+2024-10-10 10:59:22,556 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 10:59:22,587 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Traceback (most recent call last):
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 62, in <module>
+    generate_audio(prompt)
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 54, in generate_audio
+    display_audio(res, 32000)
+  File "C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\utils\notebook.py", line 32, in display_audio
+    ipd.display(ipd.Audio(audio, rate=sample_rate))
+NameError: name 'ipd' is not defined
+
+2024-10-10 11:00:53,237 - INFO - Output directory created or already exists.
+2024-10-10 11:00:56,635 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 11:01:02,624 - INFO - MusicGen model loaded.
+2024-10-10 11:01:02,969 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 11:01:30,535 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie�vocal�samples'
+2024-10-10 11:01:30,537 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 11:01:30,566 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Error: WARNING[XFORMERS]: xFormers can't load C++/CUDA extensions. xFormers was built for:
+    PyTorch 2.1.0+cu121 with CUDA 1201 (you have 2.1.0+cu118)
+    Python  3.9.13 (you have 3.9.20)
+  Please reinstall xformers (see https://github.com/facebookresearch/xformers#installing-xformers)
+  Memory-efficient attention, SwiGLU, sparse and more won't be available.
+  Set XFORMERS_MORE_DETAILS=1 for more details
+A matching Triton is not available, some optimizations will not be enabled.
+Error caught was: No module named 'triton'
+2024-10-10 11:00:53,237 - INFO - Output directory created or already exists.
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\models\musicgen.py:80: UserWarning: MusicGen pretrained model relying on deprecated checkpoint mapping. Please use full pre-trained id instead: facebook/musicgen-medium
+  warnings.warn(
+2024-10-10 11:00:56,635 - INFO - T5 will be evaluated with autocast as float32
+C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\torch\nn\utils\weight_norm.py:30: UserWarning: torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.
+  warnings.warn("torch.nn.utils.weight_norm is deprecated in favor of torch.nn.utils.parametrizations.weight_norm.")
+2024-10-10 11:01:02,624 - INFO - MusicGen model loaded.
+2024-10-10 11:01:02,969 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 11:01:30,535 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie�vocal�samples'
+2024-10-10 11:01:30,537 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 11:01:30,566 - INFO - Saved: ./static/audio_output\generated_audio_medium_1.wav
+Traceback (most recent call last):
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 62, in <module>
+    generate_audio(prompt)
+  File "C:\Users\eerla\OneDrive\Desktop\movie_gen\genVisionary\generate_audio.py", line 54, in generate_audio
+    display_audio(res, 32000)
+  File "C:\Users\eerla\anaconda3\envs\ML_generate_music\lib\site-packages\audiocraft\utils\notebook.py", line 32, in display_audio
+    ipd.display(ipd.Audio(audio, rate=sample_rate))
+NameError: name 'ipd' is not defined
+
+2024-10-10 11:05:50,144 - INFO - Output directory created or already exists.
+2024-10-10 11:05:53,811 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 11:05:59,258 - INFO - MusicGen model loaded.
+2024-10-10 11:05:59,602 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 11:06:26,445 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-10-10 11:06:26,446 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 11:06:26,480 - INFO - Saved: audio_output\generated_audio_medium_1.wav
+2024-10-10 11:07:28,024 - INFO - Output directory created or already exists.
+2024-10-10 11:07:31,530 - INFO - T5 will be evaluated with autocast as float32
+2024-10-10 11:07:37,130 - INFO - MusicGen model loaded.
+2024-10-10 11:07:37,568 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-10-10 11:08:04,478 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-10-10 11:08:04,479 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-10-10 11:08:04,508 - INFO - Saved: audio_output\generated_audio_medium_1.wav
+2024-11-13 19:09:55,604 - INFO - Output directory created or already exists.
+2024-11-13 19:12:48,349 - INFO - Output directory created or already exists.
+2024-11-13 19:13:04,718 - INFO - Output directory created or already exists.
+2024-11-13 19:14:26,400 - ERROR - Usage: python generate_audio.py '<prompt>'
+2024-11-13 19:39:23,418 - INFO - Output directory created or already exists.
+2024-11-13 19:39:29,298 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 19:39:35,050 - INFO - MusicGen model loaded.
+2024-11-13 19:39:35,362 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-11-13 19:40:01,686 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-11-13 19:40:01,687 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-11-13 19:40:01,717 - INFO - Saved: audio_output\generated_audio_medium_new_1.wav
+2024-11-13 20:50:44,229 - INFO - Directory already exists at audio_output
+2024-11-13 20:50:44,230 - INFO - Directory created at models
+2024-11-13 20:50:44,230 - INFO - Directory already exists at models
+2024-11-13 20:50:44,230 - INFO - Downloading and loading the pre-trained model.
+2024-11-13 20:50:47,515 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 20:51:52,318 - INFO - Directory already exists at audio_output
+2024-11-13 20:51:52,318 - INFO - Directory already exists at models
+2024-11-13 20:51:52,318 - INFO - Directory already exists at models
+2024-11-13 20:51:52,319 - INFO - Downloading and loading the pre-trained model.
+2024-11-13 20:51:55,242 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 20:53:18,403 - INFO - Directory already exists at audio_output
+2024-11-13 20:53:18,403 - INFO - Loading the pre-trained model directly from the source.
+2024-11-13 20:53:21,306 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 20:53:26,335 - INFO - MusicGen model ready for generation.
+2024-11-13 20:53:26,642 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-11-13 20:53:52,496 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-11-13 20:53:52,497 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-11-13 20:53:52,528 - INFO - Saved: audio_output\generated_audio_medium_new_1.wav
+2024-11-13 20:54:32,177 - INFO - Directory already exists at audio_output
+2024-11-13 20:54:32,177 - INFO - Loading the pre-trained model directly from the source.
+2024-11-13 20:54:35,325 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 20:54:40,294 - INFO - MusicGen model ready for generation.
+2024-11-13 20:54:40,604 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-11-13 20:55:07,862 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-11-13 20:55:07,863 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-11-13 20:55:07,895 - INFO - Saved: audio_output\generated_audio_medium_new_1.wav
+2024-11-13 21:00:56,473 - INFO - Directory already exists at audio_output
+2024-11-13 21:00:56,473 - INFO - Loading the pre-trained model on device: cuda
+2024-11-13 21:00:58,990 - INFO - T5 will be evaluated with autocast as float32
+2024-11-13 21:01:04,783 - INFO - MusicGen model ready for generation.
+2024-11-13 21:01:05,072 - INFO - New pattern, time steps: 400, sequence steps: 404
+2024-11-13 21:01:31,416 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2024-11-13 21:01:31,417 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2024-11-13 21:01:31,453 - INFO - Saved: audio_output\generated_audio_medium_new_1.wav
+2025-01-22 14:20:03,171 - INFO - Directory already exists at audio_output
+2025-01-22 14:20:03,172 - INFO - Loading the pre-trained model on device: cuda
+2025-01-22 14:20:06,502 - INFO - T5 will be evaluated with autocast as float32
+2025-01-22 14:20:12,306 - INFO - MusicGen model ready for generation.
+2025-01-22 14:20:12,667 - INFO - New pattern, time steps: 400, sequence steps: 404
+2025-01-22 14:20:38,233 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2025-01-22 14:20:38,234 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2025-01-22 14:20:38,265 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-01-30 16:36:42,123 - INFO - Directory already exists at audio_output
+2025-01-30 16:36:42,123 - INFO - Loading the pre-trained model on device: cuda
+2025-01-30 16:36:46,478 - INFO - T5 will be evaluated with autocast as float32
+2025-01-30 16:36:57,672 - INFO - MusicGen model ready for generation.
+2025-01-30 16:36:58,230 - INFO - New pattern, time steps: 400, sequence steps: 404
+2025-01-30 16:40:15,583 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2025-01-30 16:40:15,585 - INFO - Audio tensor shape before saving: torch.Size([1, 256000])
+2025-01-30 16:40:15,618 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-01-30 16:41:38,697 - INFO - Directory already exists at audio_output
+2025-01-30 16:41:38,698 - INFO - Loading the pre-trained model on device: cuda
+2025-01-30 16:41:43,025 - INFO - T5 will be evaluated with autocast as float32
+2025-01-30 16:41:51,197 - INFO - MusicGen model ready for generation.
+2025-01-30 16:41:51,530 - INFO - New pattern, time steps: 1000, sequence steps: 1004
+2025-01-30 16:43:14,884 - INFO - Audio generation started for prompt: 'Jazz-infused trip-hop with airy vocals, brushed drums, and mellow horn sections'
+2025-01-30 16:43:14,929 - INFO - Audio tensor shape before saving: torch.Size([1, 640000])
+2025-01-30 16:43:14,968 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-01-30 16:44:34,323 - INFO - Directory already exists at audio_output
+2025-01-30 16:44:34,323 - INFO - Loading the pre-trained model on device: cuda
+2025-01-30 16:44:36,444 - INFO - T5 will be evaluated with autocast as float32
+2025-01-30 16:44:43,202 - INFO - MusicGen model ready for generation.
+2025-01-30 16:44:43,556 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-01-30 16:45:25,239 - INFO - Audio generation started for prompt: 'Ambient soundscape with field recordings, ethereal strings, and subtle electronic textures'
+2025-01-30 16:45:25,241 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-01-30 16:45:25,274 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-01-30 16:46:11,697 - INFO - Directory already exists at audio_output
+2025-01-30 16:46:11,697 - INFO - Loading the pre-trained model on device: cuda
+2025-01-30 16:46:13,684 - INFO - T5 will be evaluated with autocast as float32
+2025-01-30 16:46:19,296 - INFO - MusicGen model ready for generation.
+2025-01-30 16:46:19,596 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-01-30 16:47:01,053 - INFO - Audio generation started for prompt: 'Cinematic orchestral with dark, brooding synths and glitchy sound effects'
+2025-01-30 16:47:01,055 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-01-30 16:47:01,089 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-01-30 16:48:40,455 - INFO - Directory already exists at audio_output
+2025-01-30 16:48:40,456 - INFO - Loading the pre-trained model on device: cuda
+2025-01-30 16:48:42,828 - INFO - T5 will be evaluated with autocast as float32
+2025-01-30 16:48:48,792 - INFO - MusicGen model ready for generation.
+2025-01-30 16:48:48,951 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-01-30 16:49:29,851 - INFO - Audio generation started for prompt: 'A peaceful piano melody, for a rainy day, indian classical music'
+2025-01-30 16:49:29,853 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-01-30 16:49:29,860 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-02-12 16:41:14,136 - INFO - Directory already exists at audio_output
+2025-02-12 16:41:14,136 - INFO - Loading the pre-trained model on device: cuda
+2025-02-12 16:41:18,258 - INFO - T5 will be evaluated with autocast as float32
+2025-02-12 16:41:27,998 - INFO - MusicGen model ready for generation.
+2025-02-12 16:41:28,570 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-02-12 16:42:49,458 - INFO - Audio generation started for prompt: 'Jazz-infused trip-hop with airy vocals, brushed drums, and mellow horn sections'
+2025-02-12 16:42:49,461 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-02-12 16:42:49,519 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-02-19 16:16:34,255 - INFO - Directory already exists at audio_output
+2025-02-19 16:16:34,256 - INFO - Loading the pre-trained model on device: cuda
+2025-02-19 16:16:38,579 - INFO - T5 will be evaluated with autocast as float32
+2025-02-19 16:16:49,314 - INFO - MusicGen model ready for generation.
+2025-02-19 16:16:49,873 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-02-19 16:18:12,060 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2025-02-19 16:18:12,063 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-02-19 16:18:12,128 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-05-08 08:17:48,491 - INFO - Directory already exists at audio_output
+2025-05-08 08:17:48,492 - INFO - Loading the pre-trained model on device: cuda
+2025-05-08 08:17:53,733 - INFO - T5 will be evaluated with autocast as float32
+2025-05-08 08:18:04,028 - INFO - MusicGen model ready for generation.
+2025-05-08 08:18:04,616 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-05-08 08:19:28,530 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2025-05-08 08:19:28,535 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-05-08 08:19:28,605 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-05-08 15:38:35,122 - INFO - Directory already exists at audio_output
+2025-05-08 15:38:35,123 - INFO - Loading the pre-trained model on device: cuda
+2025-05-08 15:38:39,879 - INFO - T5 will be evaluated with autocast as float32
+2025-05-08 15:38:49,125 - INFO - MusicGen model ready for generation.
+2025-05-08 15:38:49,666 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-05-08 15:40:09,722 - INFO - Audio generation started for prompt: 'rabindra sangeet'
+2025-05-08 15:40:09,724 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-05-08 15:40:09,779 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-05-08 15:41:50,292 - INFO - Directory already exists at audio_output
+2025-05-08 15:41:50,293 - INFO - Loading the pre-trained model on device: cuda
+2025-05-08 15:41:53,728 - INFO - T5 will be evaluated with autocast as float32
+2025-05-08 15:42:00,964 - INFO - MusicGen model ready for generation.
+2025-05-08 15:42:01,462 - INFO - New pattern, time steps: 500, sequence steps: 504
+2025-05-08 15:43:22,134 - INFO - Audio generation started for prompt: 'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples'
+2025-05-08 15:43:22,137 - INFO - Audio tensor shape before saving: torch.Size([1, 320000])
+2025-05-08 15:43:22,185 - INFO - Saved: audio_output\generated_audio_medium_new2.0_1.wav
+2025-05-08 15:48:34,307 - INFO - Directory already exists at audio_output
+2025-05-08 15:48:34,307 - INFO - Loading the pre-trained model on device: cuda
+2025-05-08 15:48:38,971 - INFO - T5 will be evaluated with autocast as float32
+2025-05-08 15:48:46,284 - INFO - MusicGen model ready for generation.
+2025-05-08 15:48:46,683 - INFO - New pattern, time steps: 500, sequence steps: 504

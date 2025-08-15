@@ -1,0 +1,7 @@
+conda activate ML_generate_music
+'Deep house with tribal percussion and a soulful, haunting vocal loop',
+'Cinematic orchestral with dark, brooding synths and glitchy sound effects',
+'Jazz-infused trip-hop with airy vocals, brushed drums, and mellow horn sections',
+'80s synthwave with distorted vocals and a pulsating retro bassline',
+'Ambient soundscape with field recordings, ethereal strings, and subtle electronic textures',
+'Futuristic cyberpunk with distorted guitars, heavy industrial beats, and eerie vocal samples',
