@@ -24,3 +24,4 @@ def load_model(model_name, model_class, device=None):
     logging.info(f"Loading the pre-trained model on device: {device}")
     model = model_class.get_pretrained(f'facebook/musicgen-{model_name}', device=device)
     return model
+
