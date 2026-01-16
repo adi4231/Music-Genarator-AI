@@ -1,2 +1,3 @@
 # genVisionary
-Entertainment using gen AI
+Entertainment Using Generative AI, 
+
